@@ -1,0 +1,30 @@
+# Node & Hardhat
+node_modules
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.DS_Store
+.env
+.env.local
+.env.production
+coverage
+coverage.json
+artifacts
+cache
+typechain-types
+dist
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+Thumbs.db
+
+# Hardhat
+.hardhat_cache
+
+# IDE
+.vscode/
+.idea/
